@@ -1,0 +1,6 @@
+{
+  "name": "PREMIUM CHESS",
+  "description": "Living 3D Wizard's Chess with animated stone warriors, dramatic combat shatter effects, local 2-player pass-and-play, online multiplayer, and multi-tier AI opponents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
